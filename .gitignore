@@ -1,0 +1,13 @@
+# Reference papers are COPYRIGHTED — we do not re-host them.
+# The fetcher script and the index ARE committed, so anyone can rebuild the
+# library locally in one command:   python fetch_references.py
+references/*.pdf
+
+# Farm-plan deployment runbook — belongs to a different project, kept local.
+DEPLOY.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
